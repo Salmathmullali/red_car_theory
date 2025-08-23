@@ -10,9 +10,12 @@ Count how many red cars pass the line. But here’s the twist—you may get dist
 
 When you focus on something (like red cars, or an opportunity), you start noticing it everywhere. Without focus, you might miss it even when it’s right in front of you.
 
-The game blends psychology with computer vision, showing how staying focused can improve both attention and technical learning.
+The game blends psychology with computer vision, showing how staying focused can improve both attention and technical learning.<br><br>
 
-<h2>Technologies Used</h2>h
+<img src="https://github.com/user-attachments/assets/82c77131-b205-4a8c-80b7-c00217f14a2c"><br><br>
+
+
+<h2>Technologies Used</h2>
 
 <li>Python 3</li>
 
